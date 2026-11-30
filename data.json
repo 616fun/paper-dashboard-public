@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-11-28T04:29:07Z",
-  "as_of": "2026-11-27",
+  "rendered_at_utc": "2026-11-30T21:35:46Z",
+  "as_of": "2026-11-30",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-11-27",
-    "current": 976288.29,
+    "as_of": "2026-11-30",
+    "current": 980432.1,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 15213.530000000028,
-    "day_pct": 1.5829705068937643,
-    "incep_pnl": -23711.709999999963,
-    "incep_pct": -2.3711709999999964,
-    "deployed_pct": 91.36439503950211,
+    "day_pnl": 4143.8099999999395,
+    "day_pct": 0.4244453244440676,
+    "incep_pnl": -19567.900000000023,
+    "incep_pct": -1.9567900000000022,
+    "deployed_pct": 91.4008935447952,
     "open_count": 2,
-    "cash_interest": 6770.04,
+    "cash_interest": 6791.84,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 207.4,
-    "total_incl_cash": 983058.3300000001
+    "cash_interest_month": 229.2,
+    "total_incl_cash": 987223.94
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 149,
+      "days_held": 151,
       "entry_price": 371.3662,
-      "last_price": 359.3999938964844,
-      "position_value": 884121.3613653961,
+      "last_price": 361.0799865722656,
+      "position_value": 888254.1310838714,
       "cost_basis": 913558.14,
-      "unrealized": -29436.779661343782,
-      "unrealized_pct": -3.2222119577698742,
+      "unrealized": -25304.00994286849,
+      "unrealized_pct": -2.769830272042624,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -48,27 +48,64 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 11,
+      "days_held": 13,
       "entry_price": 160.06,
-      "last_price": 163.8300018310547,
-      "position_value": 7858.531995831298,
+      "last_price": 164.05999755859375,
+      "position_value": 7869.564338891601,
       "cost_basis": 7677.7,
-      "unrealized": 180.83793983129908,
-      "unrealized_pct": 2.3553678814536383,
+      "unrealized": 191.87028289160207,
+      "unrealized_pct": 2.499061326123804,
       "stop": 150.17,
-      "stop_dist_pct": -8.337912273932105,
+      "stop_dist_pct": -8.466413364191947,
       "target_1": 174.68,
-      "t1_dist_pct": 6.622717480119478,
+      "t1_dist_pct": 6.473243081460696,
       "target_2": 187.56,
-      "t2_dist_pct": 14.48452536392952,
+      "t2_dist_pct": 14.324029495985618,
       "max_hold": "2027-01-16",
-      "days_to_max": 49,
+      "days_to_max": 47,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $980,432",
+      "detail": "daily return +0.42% \u00b7 positions value $896,124",
+      "ts": "2026-11-30"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 3 ticker(s)",
+      "detail": "BILL (REJECT) \u00b7 VFC (DEFER) \u00b7 ACM (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-11-30",
+      "ticker": "VFC",
+      "company": "V.F",
+      "verdict": "DEFER",
+      "setup": "momentum_breakout",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "BILL",
+      "company": "BILL Holdings",
+      "verdict": "REJECT",
+      "setup": "merger_arb_cash_deal",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "ACM",
+      "company": "AECOM",
+      "verdict": "DEFER",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "reason": "defer"
+    },
     {
       "date": "2026-11-27",
       "ticker": "VFC",
@@ -295,6 +332,38 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "CROX",
+      "company": "Crocs",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.5,
+      "stop": 153.4,
+      "target_1": 164.24,
+      "target_2": 172.49,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-11-30",
+      "setup": "support_hold",
+      "decision_doc": "/sessions/rcw-01jb1md6metayvxonguvmfn4/mnt/tradingagents-cowork/reports/CROX/2026-11/CROX-decision-2026-11-30.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "IDXX",
+      "company": "IDEXX Laboratories",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.5,
+      "stop": 682.0,
+      "target_1": 739.15,
+      "target_2": 757.24,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-11-30",
+      "setup": "breakout_pullback",
+      "decision_doc": "/sessions/rcw-01jb1md6metayvxonguvmfn4/mnt/tradingagents-cowork/reports/IDXX/2026-11/IDXX-decision-2026-11-30.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "ANF",
@@ -4764,6 +4833,10 @@
     {
       "date": "2026-11-27",
       "nav": 976288.29
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 980432.1
     }
   ],
   "spy_aligned": [
@@ -5346,11 +5419,15 @@
     {
       "date": "2026-11-27",
       "nav_equiv": 1014359.13
+    },
+    {
+      "date": "2026-11-30",
+      "nav_equiv": 1020765.69
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -2.37,
-    "sharpe": -0.6,
+    "total_return_pct": -1.96,
+    "sharpe": -0.54,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
