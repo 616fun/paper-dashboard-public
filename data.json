@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-11-30T21:38:25Z",
-  "as_of": "2026-11-30",
+  "rendered_at_utc": "2026-12-01T11:27:34Z",
+  "as_of": "2026-12-01",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "current": 980432.1,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 4143.8099999999395,
-    "day_pct": 0.4244453244440676,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -19567.900000000023,
     "incep_pct": -1.9567900000000022,
     "deployed_pct": 91.4008935447952,
     "open_count": 2,
-    "cash_interest": 6791.84,
+    "cash_interest": 6799.11,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 229.2,
-    "total_incl_cash": 987223.94
+    "cash_interest_month": 7.27,
+    "total_incl_cash": 987231.21
   },
   "positions": [
     {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 151,
+      "days_held": 152,
       "entry_price": 371.3662,
       "last_price": 361.0799865722656,
       "position_value": 888254.1310838714,
@@ -48,7 +48,7 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 13,
+      "days_held": 14,
       "entry_price": 160.06,
       "last_price": 164.05999755859375,
       "position_value": 7869.564338891601,
@@ -62,7 +62,7 @@
       "target_2": 187.56,
       "t2_dist_pct": 14.324029495985618,
       "max_hold": "2027-01-16",
-      "days_to_max": 47,
+      "days_to_max": 46,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -71,17 +71,57 @@
     {
       "kind": "MTM",
       "label": "MTM mark: NAV $980,432",
-      "detail": "daily return +0.42% \u00b7 positions value $896,124",
-      "ts": "2026-11-30"
+      "detail": "daily return +0.00% \u00b7 positions value $896,124",
+      "ts": "2026-12-01"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 3 ticker(s)",
-      "detail": "BILL (REJECT) \u00b7 VFC (DEFER) \u00b7 ACM (DEFER)",
+      "label": "Autopilot analyzed 5 ticker(s)",
+      "detail": "ANF (DEFER) \u00b7 APP (DEFER) \u00b7 BILL (REJECT) \u00b7 MRNA (DEFER) \u00b7 VFC (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-01",
+      "ticker": "VFC",
+      "company": "V.F",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "BILL",
+      "company": "BILL Holdings",
+      "verdict": "REJECT",
+      "setup": "merger_arb_cash_deal",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "ANF",
+      "company": "Abercrombie & Fitch Co",
+      "verdict": "DEFER",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "reason": "defer"
+    },
     {
       "date": "2026-11-30",
       "ticker": "VFC",
@@ -308,22 +348,6 @@
     },
     {
       "date": "2026-11-17",
-      "ticker": "APP",
-      "company": "AppLovin",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-16",
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "verdict": "REJECT",
-      "setup": "support_hold",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-11-16",
       "ticker": "APP",
       "company": "AppLovin",
       "verdict": "DEFER",
@@ -4836,6 +4860,10 @@
     },
     {
       "date": "2026-11-30",
+      "nav": 980432.1
+    },
+    {
+      "date": "2026-12-01",
       "nav": 980432.1
     }
   ],
