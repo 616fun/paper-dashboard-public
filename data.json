@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-01T21:38:16Z",
-  "as_of": "2026-12-01",
+  "rendered_at_utc": "2026-12-02T17:58:50Z",
+  "as_of": "2026-12-02",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-01",
-    "current": 988601.05,
+    "as_of": "2026-12-02",
+    "current": 991406.99,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 8168.95000000007,
-    "day_pct": 0.8331989538082311,
-    "incep_pnl": -11398.949999999953,
-    "incep_pct": -1.1398949999999952,
-    "deployed_pct": 91.47194917504892,
+    "day_pnl": 2805.939999999944,
+    "day_pct": 0.28382935664492204,
+    "incep_pnl": -8593.01000000001,
+    "incep_pct": -0.8593010000000009,
+    "deployed_pct": 91.496085780069,
     "open_count": 2,
-    "cash_interest": 6799.11,
+    "cash_interest": 6806.37,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 7.27,
-    "total_incl_cash": 995400.16
+    "cash_interest_month": 14.53,
+    "total_incl_cash": 998213.36
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 152,
+      "days_held": 153,
       "entry_price": 371.3662,
-      "last_price": 364.4200134277344,
-      "position_value": 896470.5727661285,
+      "last_price": 365.5,
+      "position_value": 899127.33185,
       "cost_basis": 913558.14,
-      "unrealized": -17087.568260611384,
-      "unrealized_pct": -1.8704412443204568,
+      "unrealized": -14430.809176739887,
+      "unrealized_pct": -1.5796267942532076,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -48,21 +48,21 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 14,
+      "days_held": 15,
       "entry_price": 160.06,
-      "last_price": 163.07000732421875,
-      "position_value": 7822.076883325195,
+      "last_price": 166.17999267578125,
+      "position_value": 7971.255416674804,
       "cost_basis": 7677.7,
-      "unrealized": 144.38282732519565,
-      "unrealized_pct": 1.880549371622365,
+      "unrealized": 293.56136067480475,
+      "unrealized_pct": 3.823561586768244,
       "stop": 150.17,
-      "stop_dist_pct": -7.910717326804758,
+      "stop_dist_pct": -9.634127681673997,
       "target_1": 174.68,
-      "t1_dist_pct": 7.119637060356573,
+      "t1_dist_pct": 5.114940244823787,
       "target_2": 187.56,
-      "t2_dist_pct": 15.01808522464208,
+      "t2_dist_pct": 12.865572431412579,
       "max_hold": "2027-01-16",
-      "days_to_max": 46,
+      "days_to_max": 45,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -70,18 +70,42 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $988,601",
-      "detail": "daily return +0.83% \u00b7 positions value $904,293",
-      "ts": "2026-12-01"
+      "label": "MTM mark: NAV $991,407",
+      "detail": "daily return +0.28% \u00b7 positions value $907,099",
+      "ts": "2026-12-02"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "ANF (DEFER) \u00b7 APP (DEFER) \u00b7 BILL (REJECT) \u00b7 MRNA (DEFER) \u00b7 VFC (DEFER)",
+      "label": "Autopilot analyzed 3 ticker(s)",
+      "detail": "APP (DEFER) \u00b7 MRNA (DEFER) \u00b7 VFC (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-02",
+      "ticker": "VFC",
+      "company": "V.F",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "verdict": "DEFER",
+      "setup": "breakout_retest",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-01",
       "ticker": "VFC",
@@ -321,41 +345,41 @@
       "verdict": "DEFER",
       "setup": "support_hold",
       "reason": "defer"
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "verdict": "REJECT",
-      "setup": "support_hold",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "FISV",
-      "company": "Fiserv",
-      "verdict": "DEFER",
-      "setup": "post_earnings_range_breakout",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "BKH",
-      "company": "Black Hills",
-      "verdict": "DEFER",
-      "setup": "\u2014",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "APP",
-      "company": "AppLovin",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "CAH",
+      "company": "Cardinal Health",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.5,
+      "stop": 242.5,
+      "target_1": 271.3,
+      "target_2": 280.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-02",
+      "setup": "pullback_to_sma50",
+      "decision_doc": "/sessions/rcw-01jb1md6wesjtebswyzxczpx/mnt/tradingagents-cowork/reports/CAH/2026-12/CAH-decision-2026-12-02.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "ACM",
+      "company": "AECOM",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.5,
+      "stop": 80.4,
+      "target_1": 87.66,
+      "target_2": 90.5,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-02",
+      "setup": "support_hold",
+      "decision_doc": "/sessions/rcw-01jb1md6wesjtebswyzxczpx/mnt/tradingagents-cowork/reports/ACM/2026-12/ACM-decision-2026-12-02.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "CROX",
@@ -4865,6 +4889,10 @@
     {
       "date": "2026-12-01",
       "nav": 988601.05
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 991406.99
     }
   ],
   "spy_aligned": [
@@ -5455,11 +5483,15 @@
     {
       "date": "2026-12-01",
       "nav_equiv": 1029303.18
+    },
+    {
+      "date": "2026-12-02",
+      "nav_equiv": 1031851.92
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -1.14,
-    "sharpe": -0.43,
+    "total_return_pct": -0.86,
+    "sharpe": -0.39,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
