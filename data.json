@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-02T21:38:16Z",
-  "as_of": "2026-12-02",
+  "rendered_at_utc": "2026-12-03T21:35:43Z",
+  "as_of": "2026-12-03",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-02",
-    "current": 988941.4,
+    "as_of": "2026-12-03",
+    "current": 989875.89,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 340.3499999999767,
-    "day_pct": 0.03442743662875704,
-    "incep_pnl": -11058.599999999977,
-    "incep_pct": -1.1058599999999978,
-    "deployed_pct": 91.47488415390437,
+    "day_pnl": 934.4899999999907,
+    "day_pct": 0.09449397102800941,
+    "incep_pnl": -10124.109999999986,
+    "incep_pct": -1.0124109999999986,
+    "deployed_pct": 91.48293226941814,
     "open_count": 2,
-    "cash_interest": 6806.37,
+    "cash_interest": 6813.64,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 14.53,
-    "total_incl_cash": 995747.77
+    "cash_interest_month": 21.8,
+    "total_incl_cash": 996689.53
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 153,
+      "days_held": 154,
       "entry_price": 371.3662,
-      "last_price": 364.510009765625,
-      "position_value": 896691.9631003662,
+      "last_price": 364.8699951171875,
+      "position_value": 897577.5244373168,
       "cost_basis": 913558.14,
-      "unrealized": -16866.177926373668,
-      "unrealized_pct": -1.846207391619095,
+      "unrealized": -15980.616589423036,
+      "unrealized_pct": -1.749271980813675,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -48,21 +48,21 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 15,
+      "days_held": 16,
       "entry_price": 160.06,
-      "last_price": 165.5500030517578,
-      "position_value": 7941.036326385498,
+      "last_price": 166.57000732421875,
+      "position_value": 7989.963483325195,
       "cost_basis": 7677.7,
-      "unrealized": 263.3422703854985,
-      "unrealized_pct": 3.4299656702223063,
+      "unrealized": 312.26942732519547,
+      "unrealized_pct": 4.067229366624237,
       "stop": 150.17,
-      "stop_dist_pct": -9.29024631123045,
+      "stop_dist_pct": -9.845714476254486,
       "target_1": 174.68,
-      "t1_dist_pct": 5.514948221044597,
+      "t1_dist_pct": 4.868819306704857,
       "target_2": 187.56,
-      "t2_dist_pct": 13.2950749275196,
+      "t2_dist_pct": 12.601303807909106,
       "max_hold": "2027-01-16",
-      "days_to_max": 45,
+      "days_to_max": 44,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -70,18 +70,58 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $988,941",
-      "detail": "daily return +0.03% \u00b7 positions value $904,633",
-      "ts": "2026-12-02"
+      "label": "MTM mark: NAV $989,876",
+      "detail": "daily return +0.09% \u00b7 positions value $905,567",
+      "ts": "2026-12-03"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 3 ticker(s)",
-      "detail": "APP (DEFER) \u00b7 MRNA (DEFER) \u00b7 VFC (DEFER)",
+      "label": "Autopilot analyzed 5 ticker(s)",
+      "detail": "APP (DEFER) \u00b7 BILL (REJECT) \u00b7 MRNA (DEFER) \u00b7 ROIV (DEFER) \u00b7 ACM (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-03",
+      "ticker": "ROIV",
+      "company": "Roivant Sciences",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "BILL",
+      "company": "BILL Holdings",
+      "verdict": "REJECT",
+      "setup": "merger_arb_cash_deal",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "verdict": "DEFER",
+      "setup": "breakout_retest",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "ACM",
+      "company": "AECOM",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-02",
       "ticker": "VFC",
@@ -321,30 +361,6 @@
       "verdict": "REJECT",
       "setup": "merger_arbitrage_pin",
       "reason": "reject"
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "CBOE",
-      "company": "Cboe Global Markets",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "BKH",
-      "company": "Black Hills",
-      "verdict": "DEFER",
-      "setup": "\u2014",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "APP",
-      "company": "AppLovin",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
     }
   ],
   "watch_list": [
@@ -4893,6 +4909,10 @@
     {
       "date": "2026-12-02",
       "nav": 988941.4
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 989875.89
     }
   ],
   "spy_aligned": [
@@ -5487,11 +5507,15 @@
     {
       "date": "2026-12-02",
       "nav_equiv": 1029038.56
+    },
+    {
+      "date": "2026-12-03",
+      "nav_equiv": 1029484.24
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -1.11,
-    "sharpe": -0.43,
+    "total_return_pct": -1.01,
+    "sharpe": -0.42,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
