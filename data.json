@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-03T21:58:02Z",
-  "as_of": "2026-12-03",
+  "rendered_at_utc": "2026-12-04T11:25:03Z",
+  "as_of": "2026-12-04",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "current": 989875.89,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 934.4899999999907,
-    "day_pct": 0.09449397102800941,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -10124.109999999986,
     "incep_pct": -1.0124109999999986,
     "deployed_pct": 91.48293226941814,
     "open_count": 2,
-    "cash_interest": 6813.64,
+    "cash_interest": 6820.9,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 21.8,
-    "total_incl_cash": 996689.53
+    "cash_interest_month": 29.06,
+    "total_incl_cash": 996696.79
   },
   "positions": [
     {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 154,
+      "days_held": 155,
       "entry_price": 371.3662,
       "last_price": 364.8699951171875,
       "position_value": 897577.5244373168,
@@ -48,7 +48,7 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 16,
+      "days_held": 17,
       "entry_price": 160.06,
       "last_price": 166.57000732421875,
       "position_value": 7989.963483325195,
@@ -62,7 +62,7 @@
       "target_2": 187.56,
       "t2_dist_pct": 12.601303807909106,
       "max_hold": "2027-01-16",
-      "days_to_max": 44,
+      "days_to_max": 43,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -71,17 +71,49 @@
     {
       "kind": "MTM",
       "label": "MTM mark: NAV $989,876",
-      "detail": "daily return +0.09% \u00b7 positions value $905,567",
-      "ts": "2026-12-03"
+      "detail": "daily return +0.00% \u00b7 positions value $905,567",
+      "ts": "2026-12-04"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "APP (DEFER) \u00b7 BILL (REJECT) \u00b7 MRNA (DEFER) \u00b7 ROIV (DEFER) \u00b7 ACM (DEFER)",
+      "label": "Autopilot analyzed 4 ticker(s)",
+      "detail": "APP (DEFER) \u00b7 BILL (REJECT) \u00b7 ROIV (DEFER) \u00b7 ACM (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-04",
+      "ticker": "ROIV",
+      "company": "Roivant Sciences",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "BILL",
+      "company": "BILL Holdings",
+      "verdict": "REJECT",
+      "setup": "merger_arb_cash_deal",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "ACM",
+      "company": "AECOM",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-03",
       "ticker": "ROIV",
@@ -329,41 +361,25 @@
       "verdict": "REJECT",
       "setup": "merger_arb_cash_deal",
       "reason": "reject"
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "SPCX",
-      "company": "Space Exploration Technologies",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "DEFER",
-      "setup": "event_rumor_takeover",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "APP",
-      "company": "AppLovin",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "AES",
-      "company": "AES",
-      "verdict": "REJECT",
-      "setup": "merger_arbitrage_pin",
-      "reason": "reject"
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.3,
+      "stop": 224.5,
+      "target_1": 259.73,
+      "target_2": 280.8,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-04",
+      "setup": "support_hold",
+      "decision_doc": "/sessions/rcw-01jb1md6wdjgudyonuvnmud1/mnt/tradingagents-cowork/reports/MRNA/2026-12/MRNA-decision-2026-12-04.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "CAH",
@@ -4912,6 +4928,10 @@
     },
     {
       "date": "2026-12-03",
+      "nav": 989875.89
+    },
+    {
+      "date": "2026-12-04",
       "nav": 989875.89
     }
   ],
