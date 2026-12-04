@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-04T11:25:03Z",
+  "rendered_at_utc": "2026-12-04T21:35:49Z",
   "as_of": "2026-12-04",
   "starting_nav": 1000000.0,
   "hero": {
     "as_of": "2026-12-04",
-    "current": 989875.89,
+    "current": 977599.36,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 0.0,
-    "day_pct": 0.0,
-    "incep_pnl": -10124.109999999986,
-    "incep_pct": -1.0124109999999986,
-    "deployed_pct": 91.48293226941814,
+    "day_pnl": -12276.530000000028,
+    "day_pct": -1.2402090124651919,
+    "incep_pnl": -22400.640000000014,
+    "incep_pct": -2.240064000000001,
+    "deployed_pct": 91.37597635088468,
     "open_count": 2,
     "cash_interest": 6820.9,
     "cash_yield_annual": 0.031453,
     "cash_interest_month": 29.06,
-    "total_incl_cash": 996696.79
+    "total_incl_cash": 984420.26
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 155,
       "entry_price": 371.3662,
-      "last_price": 364.8699951171875,
-      "position_value": 897577.5244373168,
+      "last_price": 359.8999938964844,
+      "position_value": 885351.3577153961,
       "cost_basis": 913558.14,
-      "unrealized": -15980.616589423036,
-      "unrealized_pct": -1.749271980813675,
+      "unrealized": -28206.783311343752,
+      "unrealized_pct": -3.0875739643283566,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -50,17 +50,17 @@
       "entry_date": "2026-11-17",
       "days_held": 17,
       "entry_price": 160.06,
-      "last_price": 166.57000732421875,
-      "position_value": 7989.963483325195,
+      "last_price": 165.52000427246094,
+      "position_value": 7939.5973569396965,
       "cost_basis": 7677.7,
-      "unrealized": 312.26942732519547,
-      "unrealized_pct": 4.067229366624237,
+      "unrealized": 261.90330093969715,
+      "unrealized_pct": 3.4112234614900263,
       "stop": 150.17,
-      "stop_dist_pct": -9.845714476254486,
+      "stop_dist_pct": -9.273806111793865,
       "target_1": 174.68,
-      "t1_dist_pct": 4.868819306704857,
+      "t1_dist_pct": 5.534071708009919,
       "target_2": 187.56,
-      "t2_dist_pct": 12.601303807909106,
+      "t2_dist_pct": 13.31560848153389,
       "max_hold": "2027-01-16",
       "days_to_max": 43,
       "setup_type": "post_earnings_breakout_pullback_entry",
@@ -70,8 +70,8 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $989,876",
-      "detail": "daily return +0.00% \u00b7 positions value $905,567",
+      "label": "MTM mark: NAV $977,599",
+      "detail": "daily return -1.24% \u00b7 positions value $893,291",
       "ts": "2026-12-04"
     },
     {
@@ -4932,7 +4932,7 @@
     },
     {
       "date": "2026-12-04",
-      "nav": 989875.89
+      "nav": 977599.36
     }
   ],
   "spy_aligned": [
@@ -5531,11 +5531,15 @@
     {
       "date": "2026-12-03",
       "nav_equiv": 1029484.24
+    },
+    {
+      "date": "2026-12-04",
+      "nav_equiv": 1014024.88
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -1.01,
-    "sharpe": -0.42,
+    "total_return_pct": -2.24,
+    "sharpe": -0.57,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
