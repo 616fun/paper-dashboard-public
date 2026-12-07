@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-05T04:02:45Z",
-  "as_of": "2026-12-04",
+  "rendered_at_utc": "2026-12-07T21:35:42Z",
+  "as_of": "2026-12-07",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-04",
-    "current": 977599.36,
+    "as_of": "2026-12-07",
+    "current": 968228.39,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": -12276.530000000028,
-    "day_pct": -1.2402090124651919,
-    "incep_pnl": -22400.640000000014,
-    "incep_pct": -2.240064000000001,
-    "deployed_pct": 91.37597635088468,
+    "day_pnl": -9370.969999999972,
+    "day_pct": -0.9585695718949705,
+    "incep_pnl": -31771.609999999986,
+    "incep_pct": -3.1771609999999986,
+    "deployed_pct": 91.29250899160269,
     "open_count": 2,
-    "cash_interest": 6820.9,
+    "cash_interest": 6842.7,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 29.06,
-    "total_incl_cash": 984420.26
+    "cash_interest_month": 50.86,
+    "total_incl_cash": 975071.09
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 156,
+      "days_held": 158,
       "entry_price": 371.3662,
-      "last_price": 359.8999938964844,
-      "position_value": 885351.3577153961,
+      "last_price": 356.1000061035156,
+      "position_value": 876003.4154846038,
       "cost_basis": 913558.14,
-      "unrealized": -28206.783311343752,
-      "unrealized_pct": -3.0875739643283566,
+      "unrealized": -37554.725542136,
+      "unrealized_pct": -4.110819427423479,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -48,27 +48,64 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 18,
+      "days_held": 20,
       "entry_price": 160.06,
-      "last_price": 165.52000427246094,
-      "position_value": 7939.5973569396965,
+      "last_price": 165.0399932861328,
+      "position_value": 7916.5723819519035,
       "cost_basis": 7677.7,
-      "unrealized": 261.90330093969715,
-      "unrealized_pct": 3.4112234614900263,
+      "unrealized": 238.87832595190412,
+      "unrealized_pct": 3.1113290554372166,
       "stop": 150.17,
-      "stop_dist_pct": -9.273806111793865,
+      "stop_dist_pct": -9.009933283475387,
       "target_1": 174.68,
-      "t1_dist_pct": 5.534071708009919,
+      "t1_dist_pct": 5.8410125460646025,
       "target_2": 187.56,
-      "t2_dist_pct": 13.31560848153389,
+      "t2_dist_pct": 13.645181549919144,
       "max_hold": "2027-01-16",
-      "days_to_max": 42,
+      "days_to_max": 40,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $968,228",
+      "detail": "daily return -0.96% \u00b7 positions value $883,920",
+      "ts": "2026-12-07"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 3 ticker(s)",
+      "detail": "PANW (DEFER) \u00b7 EPAM (DEFER) \u00b7 BIIB (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-07",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "EPAM",
+      "company": "EPAM Systems",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "BIIB",
+      "company": "Biogen",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-04",
       "ticker": "ROIV",
@@ -327,6 +364,38 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "DOCU",
+      "company": "DocuSign",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.8,
+      "stop": 79.4,
+      "target_1": 93.34,
+      "target_2": 99.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-07",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "decision_doc": "/sessions/rcw-01jb1md6roffq1uvf34cxkw6/mnt/tradingagents-cowork/reports/DOCU/2026-12/DOCU-decision-2026-12-07.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "ROIV",
+      "company": "Roivant Sciences",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.75,
+      "stop": 43.9,
+      "target_1": 48.92,
+      "target_2": 50.82,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-07",
+      "setup": "pullback_to_support",
+      "decision_doc": "/sessions/rcw-01jb1md6roffq1uvf34cxkw6/mnt/tradingagents-cowork/reports/ROIV/2026-12/ROIV-decision-2026-12-07.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "MRNA",
@@ -4896,6 +4965,10 @@
     {
       "date": "2026-12-04",
       "nav": 977599.36
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 968228.39
     }
   ],
   "spy_aligned": [
@@ -5498,11 +5571,15 @@
     {
       "date": "2026-12-04",
       "nav_equiv": 1014024.88
+    },
+    {
+      "date": "2026-12-07",
+      "nav_equiv": 1004359.28
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -2.24,
-    "sharpe": -0.57,
+    "total_return_pct": -3.18,
+    "sharpe": -0.69,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
