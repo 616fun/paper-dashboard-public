@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-07T21:37:35Z",
-  "as_of": "2026-12-07",
+  "rendered_at_utc": "2026-12-08T07:59:56Z",
+  "as_of": "2026-12-08",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "current": 968228.39,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": -9370.969999999972,
-    "day_pct": -0.9585695718949705,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -31771.609999999986,
     "incep_pct": -3.1771609999999986,
     "deployed_pct": 91.29250899160269,
     "open_count": 2,
-    "cash_interest": 6842.7,
+    "cash_interest": 6849.96,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 50.86,
-    "total_incl_cash": 975071.09
+    "cash_interest_month": 58.12,
+    "total_incl_cash": 975078.35
   },
   "positions": [
     {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 158,
+      "days_held": 159,
       "entry_price": 371.3662,
       "last_price": 356.1000061035156,
       "position_value": 876003.4154846038,
@@ -48,7 +48,7 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 20,
+      "days_held": 21,
       "entry_price": 160.06,
       "last_price": 165.0399932861328,
       "position_value": 7916.5723819519035,
@@ -62,7 +62,7 @@
       "target_2": 187.56,
       "t2_dist_pct": 13.645181549919144,
       "max_hold": "2027-01-16",
-      "days_to_max": 40,
+      "days_to_max": 39,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -71,14 +71,8 @@
     {
       "kind": "MTM",
       "label": "MTM mark: NAV $968,228",
-      "detail": "daily return -0.96% \u00b7 positions value $883,920",
-      "ts": "2026-12-07"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 3 ticker(s)",
-      "detail": "PANW (DEFER) \u00b7 EPAM (DEFER) \u00b7 BIIB (DEFER)",
-      "ts": ""
+      "detail": "daily return +0.00% \u00b7 positions value $883,920",
+      "ts": "2026-12-08"
     }
   ],
   "decisions": [
@@ -332,30 +326,6 @@
     },
     {
       "date": "2026-11-24",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-11-23",
-      "ticker": "GME",
-      "company": "GameStop",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-23",
-      "ticker": "BKH",
-      "company": "Black Hills",
-      "verdict": "DEFER",
-      "setup": "pullback_to_sma50",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-23",
       "ticker": "BILL",
       "company": "BILL Holdings",
       "verdict": "REJECT",
@@ -4968,6 +4938,10 @@
     },
     {
       "date": "2026-12-07",
+      "nav": 968228.39
+    },
+    {
+      "date": "2026-12-08",
       "nav": 968228.39
     }
   ],
