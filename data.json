@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-08T07:59:56Z",
+  "rendered_at_utc": "2026-12-08T21:35:55Z",
   "as_of": "2026-12-08",
   "starting_nav": 1000000.0,
   "hero": {
     "as_of": "2026-12-08",
-    "current": 968228.39,
+    "current": 972226.12,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 0.0,
-    "day_pct": 0.0,
-    "incep_pnl": -31771.609999999986,
-    "incep_pct": -3.1771609999999986,
-    "deployed_pct": 91.29250899160269,
+    "day_pnl": 3997.7299999999814,
+    "day_pct": 0.41289121877535334,
+    "incep_pnl": -27773.880000000005,
+    "incep_pct": -2.7773880000000006,
+    "deployed_pct": 91.32831362317235,
     "open_count": 2,
     "cash_interest": 6849.96,
     "cash_yield_annual": 0.031453,
     "cash_interest_month": 58.12,
-    "total_incl_cash": 975078.35
+    "total_incl_cash": 979076.08
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 159,
       "entry_price": 371.3662,
-      "last_price": 356.1000061035156,
-      "position_value": 876003.4154846038,
+      "last_price": 357.760009765625,
+      "position_value": 880087.0123753662,
       "cost_basis": 913558.14,
-      "unrealized": -37554.725542136,
-      "unrealized_pct": -4.110819427423479,
+      "unrealized": -33471.12865137367,
+      "unrealized_pct": -3.6638203030795355,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -50,17 +50,17 @@
       "entry_date": "2026-11-17",
       "days_held": 21,
       "entry_price": 160.06,
-      "last_price": 165.0399932861328,
-      "position_value": 7916.5723819519035,
+      "last_price": 163.25,
+      "position_value": 7830.7107,
       "cost_basis": 7677.7,
-      "unrealized": 238.87832595190412,
-      "unrealized_pct": 3.1113290554372166,
+      "unrealized": 153.01664400000027,
+      "unrealized_pct": 1.9930026240159975,
       "stop": 150.17,
-      "stop_dist_pct": -9.009933283475387,
+      "stop_dist_pct": -8.012251148545184,
       "target_1": 174.68,
-      "t1_dist_pct": 5.8410125460646025,
+      "t1_dist_pct": 7.001531393568151,
       "target_2": 187.56,
-      "t2_dist_pct": 13.645181549919144,
+      "t2_dist_pct": 14.891271056661564,
       "max_hold": "2027-01-16",
       "days_to_max": 39,
       "setup_type": "post_earnings_breakout_pullback_entry",
@@ -70,12 +70,58 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $968,228",
-      "detail": "daily return +0.00% \u00b7 positions value $883,920",
+      "label": "MTM mark: NAV $972,226",
+      "detail": "daily return +0.41% \u00b7 positions value $887,918",
       "ts": "2026-12-08"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 5 ticker(s)",
+      "detail": "PANW (DEFER) \u00b7 LSCC (DEFER) \u00b7 MRNA (DEFER) \u00b7 BAH (DEFER) \u00b7 ACM (DEFER)",
+      "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-08",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "ACM",
+      "company": "AECOM",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-07",
       "ticker": "PANW",
@@ -4942,7 +4988,7 @@
     },
     {
       "date": "2026-12-08",
-      "nav": 968228.39
+      "nav": 972226.12
     }
   ],
   "spy_aligned": [
@@ -5549,11 +5595,15 @@
     {
       "date": "2026-12-07",
       "nav_equiv": 1004359.28
+    },
+    {
+      "date": "2026-12-08",
+      "nav_equiv": 1008843.85
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -3.18,
-    "sharpe": -0.69,
+    "total_return_pct": -2.78,
+    "sharpe": -0.64,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
