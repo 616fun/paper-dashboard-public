@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-08T21:37:38Z",
-  "as_of": "2026-12-08",
+  "rendered_at_utc": "2026-12-09T07:26:32Z",
+  "as_of": "2026-12-09",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "current": 972226.12,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 3997.7299999999814,
-    "day_pct": 0.41289121877535334,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -27773.880000000005,
     "incep_pct": -2.7773880000000006,
     "deployed_pct": 91.32831362317235,
     "open_count": 2,
-    "cash_interest": 6849.96,
+    "cash_interest": 6857.23,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 58.12,
-    "total_incl_cash": 979076.08
+    "cash_interest_month": 65.39,
+    "total_incl_cash": 979083.35
   },
   "positions": [
     {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 159,
+      "days_held": 160,
       "entry_price": 371.3662,
       "last_price": 357.760009765625,
       "position_value": 880087.0123753662,
@@ -48,7 +48,7 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 21,
+      "days_held": 22,
       "entry_price": 160.06,
       "last_price": 163.25,
       "position_value": 7830.7107,
@@ -62,7 +62,7 @@
       "target_2": 187.56,
       "t2_dist_pct": 14.891271056661564,
       "max_hold": "2027-01-16",
-      "days_to_max": 39,
+      "days_to_max": 38,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -71,14 +71,8 @@
     {
       "kind": "MTM",
       "label": "MTM mark: NAV $972,226",
-      "detail": "daily return +0.41% \u00b7 positions value $887,918",
-      "ts": "2026-12-08"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "PANW (DEFER) \u00b7 LSCC (DEFER) \u00b7 MRNA (DEFER) \u00b7 BAH (DEFER) \u00b7 ACM (DEFER)",
-      "ts": ""
+      "detail": "daily return +0.00% \u00b7 positions value $887,918",
+      "ts": "2026-12-09"
     }
   ],
   "decisions": [
@@ -356,22 +350,6 @@
     },
     {
       "date": "2026-11-25",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-11-24",
-      "ticker": "GME",
-      "company": "GameStop",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-24",
       "ticker": "BILL",
       "company": "BILL Holdings",
       "verdict": "REJECT",
@@ -4988,6 +4966,10 @@
     },
     {
       "date": "2026-12-08",
+      "nav": 972226.12
+    },
+    {
+      "date": "2026-12-09",
       "nav": 972226.12
     }
   ],
