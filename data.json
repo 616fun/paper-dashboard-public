@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-09T21:37:44Z",
-  "as_of": "2026-12-09",
+  "rendered_at_utc": "2026-12-10T11:00:44Z",
+  "as_of": "2026-12-10",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "current": 972574.81,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 348.69000000006054,
-    "day_pct": 0.03586511335450034,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -27425.189999999944,
     "incep_pct": -2.7425189999999944,
     "deployed_pct": 91.33142261827652,
     "open_count": 2,
-    "cash_interest": 6857.23,
+    "cash_interest": 6864.49,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 65.39,
-    "total_incl_cash": 979432.04
+    "cash_interest_month": 72.65,
+    "total_incl_cash": 979439.3
   },
   "positions": [
     {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 160,
+      "days_held": 161,
       "entry_price": 371.3662,
       "last_price": 357.9700012207031,
       "position_value": 880603.5898219207,
@@ -48,7 +48,7 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 22,
+      "days_held": 23,
       "entry_price": 160.06,
       "last_price": 159.75,
       "position_value": 7662.8241,
@@ -62,7 +62,7 @@
       "target_2": 187.56,
       "t2_dist_pct": 17.408450704225352,
       "max_hold": "2027-01-16",
-      "days_to_max": 38,
+      "days_to_max": 37,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -71,17 +71,41 @@
     {
       "kind": "MTM",
       "label": "MTM mark: NAV $972,575",
-      "detail": "daily return +0.04% \u00b7 positions value $888,266",
-      "ts": "2026-12-09"
+      "detail": "daily return +0.00% \u00b7 positions value $888,266",
+      "ts": "2026-12-10"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "PANW (DEFER) \u00b7 CHTR (DEFER) \u00b7 FTNT (DEFER) \u00b7 GDDY (DEFER) \u00b7 BAH (DEFER)",
+      "label": "Autopilot analyzed 3 ticker(s)",
+      "detail": "CHTR (DEFER) \u00b7 NVDA (REJECT) \u00b7 BAH (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-10",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "verdict": "REJECT",
+      "setup": "avoid",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "CHTR",
+      "company": "Charter Communications",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-09",
       "ticker": "PANW",
@@ -385,25 +409,57 @@
       "verdict": "DEFER",
       "setup": "post_earnings_breakout_pullback_entry",
       "reason": "defer"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "GME",
-      "company": "GameStop",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.6,
+      "stop": 404.0,
+      "target_1": 481.24,
+      "target_2": 525.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-10",
+      "setup": "pullback_to_support",
+      "decision_doc": "/sessions/rcw-01jb1md6yazpvtxgrswtctlb/mnt/tradingagents-cowork/reports/PANW/2026-12/PANW-decision-2026-12-10.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "AVAV",
+      "company": "AeroVironment",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.75,
+      "stop": 119.4,
+      "target_1": 145.5,
+      "target_2": 157.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-10",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "decision_doc": "/sessions/rcw-01jb1md6yazpvtxgrswtctlb/mnt/tradingagents-cowork/reports/AVAV/2026-12/AVAV-decision-2026-12-10.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "CHWY",
+      "company": "Chewy",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.0,
+      "stop": 23.6,
+      "target_1": 27.25,
+      "target_2": 29.5,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-10",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "decision_doc": "/sessions/rcw-01jb1md6yazpvtxgrswtctlb/mnt/tradingagents-cowork/reports/CHWY/2026-12/CHWY-decision-2026-12-10.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "DOCU",
@@ -5016,6 +5072,10 @@
     },
     {
       "date": "2026-12-09",
+      "nav": 972574.81
+    },
+    {
+      "date": "2026-12-10",
       "nav": 972574.81
     }
   ],
