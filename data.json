@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-10T21:37:48Z",
-  "as_of": "2026-12-10",
+  "rendered_at_utc": "2026-12-11T11:54:08Z",
+  "as_of": "2026-12-11",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "current": 946696.21,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": -25878.600000000093,
-    "day_pct": -2.660833874568486,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -53303.79000000004,
     "incep_pct": -5.330379000000004,
     "deployed_pct": 91.09446102039428,
     "open_count": 2,
-    "cash_interest": 6864.49,
+    "cash_interest": 6871.76,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 72.65,
-    "total_incl_cash": 953560.7
+    "cash_interest_month": 79.92,
+    "total_incl_cash": 953567.97
   },
   "positions": [
     {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 161,
+      "days_held": 162,
       "entry_price": 371.3662,
       "last_price": 347.489990234375,
       "position_value": 854822.8392996337,
@@ -48,7 +48,7 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 23,
+      "days_held": 24,
       "entry_price": 160.06,
       "last_price": 157.7100067138672,
       "position_value": 7564.970518048095,
@@ -62,7 +62,7 @@
       "target_2": 187.56,
       "t2_dist_pct": 18.927139696525135,
       "max_hold": "2027-01-16",
-      "days_to_max": 37,
+      "days_to_max": 36,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -71,17 +71,49 @@
     {
       "kind": "MTM",
       "label": "MTM mark: NAV $946,696",
-      "detail": "daily return -2.66% \u00b7 positions value $862,388",
-      "ts": "2026-12-10"
+      "detail": "daily return +0.00% \u00b7 positions value $862,388",
+      "ts": "2026-12-11"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 3 ticker(s)",
-      "detail": "CHTR (DEFER) \u00b7 NVDA (REJECT) \u00b7 BAH (DEFER)",
+      "label": "Autopilot analyzed 4 ticker(s)",
+      "detail": "PANW (DEFER) \u00b7 QLYS (DEFER) \u00b7 BAH (DEFER) \u00b7 POOL (REJECT)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-11",
+      "ticker": "QLYS",
+      "company": "Qualys",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "POOL",
+      "company": "Pool",
+      "verdict": "REJECT",
+      "setup": "none (range; wait for trigger)",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-10",
       "ticker": "NVDA",
@@ -412,6 +444,22 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "SARO",
+      "company": "StandardAero",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.25,
+      "stop": 26.9,
+      "target_1": 30.08,
+      "target_2": 31.5,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-11",
+      "setup": "support_hold",
+      "decision_doc": "/sessions/rcw-01jb1md8svchhtgcoez1bkia/mnt/tradingagents-cowork/reports/SARO/2026-12/SARO-decision-2026-12-11.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "PANW",
@@ -5076,6 +5124,10 @@
     },
     {
       "date": "2026-12-10",
+      "nav": 946696.21
+    },
+    {
+      "date": "2026-12-11",
       "nav": 946696.21
     }
   ],
