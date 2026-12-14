@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-11T21:35:42Z",
-  "as_of": "2026-12-11",
+  "rendered_at_utc": "2026-12-14T21:32:49Z",
+  "as_of": "2026-12-14",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-11",
-    "current": 948759.48,
+    "as_of": "2026-12-14",
+    "current": 939208.16,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": 2063.2700000000186,
-    "day_pct": 0.21794425478898014,
-    "incep_pnl": -51240.52000000002,
-    "incep_pct": -5.124052000000002,
-    "deployed_pct": 91.11382792190913,
+    "day_pnl": -9551.319999999949,
+    "day_pct": -1.0067166865094144,
+    "incep_pnl": -60791.83999999997,
+    "incep_pct": -6.079183999999996,
+    "deployed_pct": 91.02345959174801,
     "open_count": 2,
-    "cash_interest": 6871.76,
+    "cash_interest": 6893.55,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 79.92,
-    "total_incl_cash": 955631.24
+    "cash_interest_month": 101.71,
+    "total_incl_cash": 946101.7100000001
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 162,
+      "days_held": 165,
       "entry_price": 371.3662,
-      "last_price": 348.3800048828125,
-      "position_value": 857012.268837683,
+      "last_price": 344.54998779296875,
+      "position_value": 847590.4547557922,
       "cost_basis": 913558.14,
-      "unrealized": -56545.87218905683,
-      "unrealized_pct": -6.1896303748665,
+      "unrealized": -65967.68627094768,
+      "unrealized_pct": -7.220962006513037,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -48,21 +48,21 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 24,
+      "days_held": 27,
       "entry_price": 160.06,
-      "last_price": 155.0800018310547,
-      "position_value": 7438.815495831298,
+      "last_price": 152.3800048828125,
+      "position_value": 7309.3031222167965,
       "cost_basis": 7677.7,
-      "unrealized": -238.87856016870137,
-      "unrealized_pct": -3.111332106051054,
+      "unrealized": -368.39093378320285,
+      "unrealized_pct": -4.7981976241331346,
       "stop": 150.17,
-      "stop_dist_pct": -3.166108958654574,
+      "stop_dist_pct": -1.4503247224018083,
       "target_1": 174.68,
-      "t1_dist_pct": 12.638636792316849,
+      "t1_dist_pct": 14.634462792107971,
       "target_2": 187.56,
-      "t2_dist_pct": 20.94402746030998,
+      "t2_dist_pct": 23.087015349712452,
       "max_hold": "2027-01-16",
-      "days_to_max": 36,
+      "days_to_max": 33,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -70,18 +70,42 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $948,759",
-      "detail": "daily return +0.22% \u00b7 positions value $864,451",
-      "ts": "2026-12-11"
+      "label": "MTM mark: NAV $939,208",
+      "detail": "daily return -1.01% \u00b7 positions value $854,900",
+      "ts": "2026-12-14"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 4 ticker(s)",
-      "detail": "PANW (DEFER) \u00b7 QLYS (DEFER) \u00b7 BAH (DEFER) \u00b7 POOL (REJECT)",
+      "label": "Autopilot analyzed 3 ticker(s)",
+      "detail": "LSCC (DEFER) \u00b7 UMBF (DEFER) \u00b7 BIIB (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-14",
+      "ticker": "UMBF",
+      "company": "UMB Financial",
+      "verdict": "DEFER",
+      "setup": "mean_reversion",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "BIIB",
+      "company": "Biogen",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-11",
       "ticker": "QLYS",
@@ -401,49 +425,41 @@
       "verdict": "DEFER",
       "setup": "post_earnings_breakout_pullback_entry",
       "reason": "defer"
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "VFC",
-      "company": "V.F",
-      "verdict": "DEFER",
-      "setup": "ma_cross",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "GME",
-      "company": "GameStop",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "FCN",
-      "company": "FTI Consulting",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "ACM",
-      "company": "AECOM",
-      "verdict": "DEFER",
-      "setup": "post_earnings_breakout_pullback_entry",
-      "reason": "defer"
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "MOG-A",
+      "company": "Moog",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.75,
+      "stop": 312.0,
+      "target_1": 348.5,
+      "target_2": 355.5,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-14",
+      "setup": "support_hold",
+      "decision_doc": "/sessions/rcw-01jb1md7bg6ndzt2gc3jxany/mnt/tradingagents-cowork/reports/MOG-A/2026-12/MOG-A-decision-2026-12-14.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.25,
+      "stop": 101.0,
+      "target_1": 114.0,
+      "target_2": 120.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-14",
+      "setup": "breakout_pullback",
+      "decision_doc": "/sessions/rcw-01jb1md7bg6ndzt2gc3jxany/mnt/tradingagents-cowork/reports/BAH/2026-12/BAH-decision-2026-12-14.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "SARO",
@@ -5129,6 +5145,10 @@
     {
       "date": "2026-12-11",
       "nav": 948759.48
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 939208.16
     }
   ],
   "spy_aligned": [
@@ -5751,11 +5771,15 @@
     {
       "date": "2026-12-11",
       "nav_equiv": 982284.33
+    },
+    {
+      "date": "2026-12-14",
+      "nav_equiv": 971337.42
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -5.12,
-    "sharpe": -0.91,
+    "total_return_pct": -6.08,
+    "sharpe": -1.03,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
