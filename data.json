@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-15T16:23:21Z",
+  "rendered_at_utc": "2026-12-15T21:32:40Z",
   "as_of": "2026-12-15",
   "starting_nav": 1000000.0,
   "hero": {
     "as_of": "2026-12-15",
-    "current": 937779.88,
+    "current": 928430.23,
     "starting": 1000000.0,
-    "cash": 84308.4,
-    "day_pnl": -1428.280000000028,
-    "day_pct": -0.15207278437615235,
-    "incep_pnl": -62220.119999999995,
-    "incep_pct": -6.222011999999999,
-    "deployed_pct": 91.00978792592565,
-    "open_count": 2,
-    "cash_interest": 6900.82,
+    "cash": 91393.09,
+    "day_pnl": -10777.930000000051,
+    "day_pct": -1.1475549786535129,
+    "incep_pnl": -71569.77000000002,
+    "incep_pct": -7.156977000000002,
+    "deployed_pct": 90.15617037803692,
+    "open_count": 1,
+    "cash_interest": 6901.43,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 108.98,
-    "total_incl_cash": 944680.7
+    "cash_interest_month": 109.59,
+    "total_incl_cash": 935331.66
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 166,
       "entry_price": 371.3662,
-      "last_price": 344.1099853515625,
-      "position_value": 846508.0519619506,
+      "last_price": 340.260009765625,
+      "position_value": 837037.1401253662,
       "cost_basis": 913558.14,
-      "unrealized": -67050.08906478924,
-      "unrealized_pct": -7.339444098153648,
+      "unrealized": -76521.00090137369,
+      "unrealized_pct": -8.37615007353253,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -42,36 +42,19 @@
       "days_to_max": null,
       "setup_type": "index_core",
       "sector": "_CORE_"
-    },
-    {
-      "ticker": "EPAM",
-      "company": "EPAM Systems",
-      "direction": "LONG",
-      "entry_date": "2026-11-17",
-      "days_held": 28,
-      "entry_price": 160.06,
-      "last_price": 150.80999755859375,
-      "position_value": 7233.993638891601,
-      "cost_basis": 7677.7,
-      "unrealized": -443.70041710839814,
-      "unrealized_pct": -5.7790843692404374,
-      "stop": 150.17,
-      "stop_dist_pct": -0.42437342945059475,
-      "target_1": 174.68,
-      "t1_dist_pct": 15.827864748908386,
-      "target_2": 187.56,
-      "t2_dist_pct": 24.368412596205953,
-      "max_hold": "2027-01-16",
-      "days_to_max": 32,
-      "setup_type": "post_earnings_breakout_pullback_entry",
-      "sector": "Technology"
     }
   ],
   "events": [
     {
+      "kind": "CLOSE",
+      "label": "Closed EPAM \u2014 HARD_STOP",
+      "detail": "47.97 shares @ $147.70 (entry $160.06) \u00b7 P&L $-593 (-7.72%) \u00b7 held 28d",
+      "ts": "2026-12-15"
+    },
+    {
       "kind": "MTM",
-      "label": "MTM mark: NAV $937,780",
-      "detail": "daily return -0.15% \u00b7 positions value $853,471",
+      "label": "MTM mark: NAV $928,430",
+      "detail": "daily return -1.15% \u00b7 positions value $837,037",
       "ts": "2026-12-15"
     },
     {
@@ -2718,18 +2701,19 @@
     }
   ],
   "closed_stats": {
-    "total_realized": 6464.260000000009,
-    "today_realized": 0.0,
-    "trade_count": 106,
-    "today_count": 0,
+    "total_realized": 5871.260000000009,
+    "today_realized": -593.0,
+    "trade_count": 107,
+    "today_count": 1,
     "win_count": 52,
-    "loss_count": 39,
+    "loss_count": 40,
     "flat_count": 15,
-    "win_rate": 0.5714285714285714,
-    "avg_hold_days": 10.943396226415095,
-    "nav_impact_pct": 0.6464260000000009,
-    "today_nav_impact_pct": 0.0,
+    "win_rate": 0.5652173913043478,
+    "avg_hold_days": 11.102803738317757,
+    "nav_impact_pct": 0.5871260000000009,
+    "today_nav_impact_pct": -0.0593,
     "by_reason": {
+      "hard_stop": 1,
       "target_2": 15,
       "soft_stop_confirmed": 1,
       "target_1": 40,
@@ -2737,6 +2721,23 @@
       "gap_through_stop": 14
     },
     "rows": [
+      {
+        "trade_id": "EPAM-2026-11-17-001",
+        "ticker": "EPAM",
+        "company": "EPAM Systems",
+        "direction": "LONG",
+        "entry_date": "2026-11-17",
+        "exit_date": "2026-12-15",
+        "entry_price": 160.06,
+        "exit_price": 147.6975,
+        "shares_closed": 47.9676,
+        "exit_reason": "hard_stop",
+        "hold_days": 28,
+        "pnl": -593.0,
+        "pnl_pct": -7.72,
+        "setup_type": "post_earnings_breakout_pullback_entry",
+        "is_partial": false
+      },
       {
         "trade_id": "DT-2026-08-10-001",
         "ticker": "DT",
@@ -5168,7 +5169,7 @@
     },
     {
       "date": "2026-12-15",
-      "nav": 937779.88
+      "nav": 928430.23
     }
   ],
   "spy_aligned": [
@@ -5798,15 +5799,15 @@
     },
     {
       "date": "2026-12-15",
-      "nav_equiv": 970000.36
+      "nav_equiv": 958997.78
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -6.22,
-    "sharpe": -1.05,
+    "total_return_pct": -7.16,
+    "sharpe": -1.16,
     "max_dd_pct": -10.5,
-    "hit_rate": 0.4906,
-    "profit_factor": 1.1,
-    "trade_count": 106
+    "hit_rate": 0.486,
+    "profit_factor": 1.09,
+    "trade_count": 107
   }
 }
