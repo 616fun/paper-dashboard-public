@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-14T21:35:46Z",
-  "as_of": "2026-12-14",
+  "rendered_at_utc": "2026-12-15T16:23:21Z",
+  "as_of": "2026-12-15",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-14",
-    "current": 939208.16,
+    "as_of": "2026-12-15",
+    "current": 937779.88,
     "starting": 1000000.0,
     "cash": 84308.4,
-    "day_pnl": -9551.319999999949,
-    "day_pct": -1.0067166865094144,
-    "incep_pnl": -60791.83999999997,
-    "incep_pct": -6.079183999999996,
-    "deployed_pct": 91.02345959174801,
+    "day_pnl": -1428.280000000028,
+    "day_pct": -0.15207278437615235,
+    "incep_pnl": -62220.119999999995,
+    "incep_pct": -6.222011999999999,
+    "deployed_pct": 91.00978792592565,
     "open_count": 2,
-    "cash_interest": 6893.55,
+    "cash_interest": 6900.82,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 101.71,
-    "total_incl_cash": 946101.7100000001
+    "cash_interest_month": 108.98,
+    "total_incl_cash": 944680.7
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 165,
+      "days_held": 166,
       "entry_price": 371.3662,
-      "last_price": 344.54998779296875,
-      "position_value": 847590.4547557922,
+      "last_price": 344.1099853515625,
+      "position_value": 846508.0519619506,
       "cost_basis": 913558.14,
-      "unrealized": -65967.68627094768,
-      "unrealized_pct": -7.220962006513037,
+      "unrealized": -67050.08906478924,
+      "unrealized_pct": -7.339444098153648,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -48,21 +48,21 @@
       "company": "EPAM Systems",
       "direction": "LONG",
       "entry_date": "2026-11-17",
-      "days_held": 27,
+      "days_held": 28,
       "entry_price": 160.06,
-      "last_price": 152.3800048828125,
-      "position_value": 7309.3031222167965,
+      "last_price": 150.80999755859375,
+      "position_value": 7233.993638891601,
       "cost_basis": 7677.7,
-      "unrealized": -368.39093378320285,
-      "unrealized_pct": -4.7981976241331346,
+      "unrealized": -443.70041710839814,
+      "unrealized_pct": -5.7790843692404374,
       "stop": 150.17,
-      "stop_dist_pct": -1.4503247224018083,
+      "stop_dist_pct": -0.42437342945059475,
       "target_1": 174.68,
-      "t1_dist_pct": 14.634462792107971,
+      "t1_dist_pct": 15.827864748908386,
       "target_2": 187.56,
-      "t2_dist_pct": 23.087015349712452,
+      "t2_dist_pct": 24.368412596205953,
       "max_hold": "2027-01-16",
-      "days_to_max": 33,
+      "days_to_max": 32,
       "setup_type": "post_earnings_breakout_pullback_entry",
       "sector": "Technology"
     }
@@ -70,18 +70,58 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $939,208",
-      "detail": "daily return -1.01% \u00b7 positions value $854,900",
-      "ts": "2026-12-14"
+      "label": "MTM mark: NAV $937,780",
+      "detail": "daily return -0.15% \u00b7 positions value $853,471",
+      "ts": "2026-12-15"
     },
     {
       "kind": "ANALYZE",
-      "label": "Autopilot analyzed 3 ticker(s)",
-      "detail": "LSCC (DEFER) \u00b7 UMBF (DEFER) \u00b7 BIIB (DEFER)",
+      "label": "Autopilot analyzed 5 ticker(s)",
+      "detail": "LSCC (DEFER) \u00b7 CMG (DEFER) \u00b7 BIIB (DEFER) \u00b7 BAH (DEFER) \u00b7 BMY (REJECT)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-15",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CMG",
+      "company": "Chipotle Mexican Grill",
+      "verdict": "DEFER",
+      "setup": "mean_reversion",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "BMY",
+      "company": "Bristol-Myers Squibb Company",
+      "verdict": "REJECT",
+      "setup": "none",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "BIIB",
+      "company": "Biogen",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-14",
       "ticker": "UMBF",
@@ -398,30 +438,6 @@
       "date": "2026-12-01",
       "ticker": "ANF",
       "company": "Abercrombie & Fitch Co",
-      "verdict": "DEFER",
-      "setup": "post_earnings_breakout_pullback_entry",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "VFC",
-      "company": "V.F",
-      "verdict": "DEFER",
-      "setup": "momentum_breakout",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "ACM",
-      "company": "AECOM",
       "verdict": "DEFER",
       "setup": "post_earnings_breakout_pullback_entry",
       "reason": "defer"
@@ -5149,6 +5165,10 @@
     {
       "date": "2026-12-14",
       "nav": 939208.16
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 937779.88
     }
   ],
   "spy_aligned": [
@@ -5775,11 +5795,15 @@
     {
       "date": "2026-12-14",
       "nav_equiv": 971337.42
+    },
+    {
+      "date": "2026-12-15",
+      "nav_equiv": 970000.36
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -6.08,
-    "sharpe": -1.03,
+    "total_return_pct": -6.22,
+    "sharpe": -1.05,
     "max_dd_pct": -10.5,
     "hit_rate": 0.4906,
     "profit_factor": 1.1,
