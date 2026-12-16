@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-16T10:03:35Z",
+  "rendered_at_utc": "2026-12-16T21:32:44Z",
   "as_of": "2026-12-16",
   "starting_nav": 1000000.0,
   "hero": {
     "as_of": "2026-12-16",
-    "current": 928430.23,
+    "current": 937187.8,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": 0.0,
-    "day_pct": 0.0,
-    "incep_pnl": -71569.77000000002,
-    "incep_pct": -7.156977000000002,
-    "deployed_pct": 90.15617037803692,
+    "day_pnl": 8757.570000000065,
+    "day_pct": 0.9432663561590476,
+    "incep_pnl": -62812.19999999995,
+    "incep_pct": -6.281219999999996,
+    "deployed_pct": 90.24815623933645,
     "open_count": 1,
     "cash_interest": 6909.3,
     "cash_yield_annual": 0.031453,
     "cash_interest_month": 117.46,
-    "total_incl_cash": 935339.53
+    "total_incl_cash": 944097.1000000001
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 167,
       "entry_price": 371.3662,
-      "last_price": null,
-      "position_value": null,
+      "last_price": 343.82000732421875,
+      "position_value": 845794.7081315246,
       "cost_basis": 913558.14,
-      "unrealized": null,
-      "unrealized_pct": null,
+      "unrealized": -67763.43289521523,
+      "unrealized_pct": -7.417528217641026,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -47,8 +47,8 @@
   "events": [
     {
       "kind": "MTM",
-      "label": "MTM mark: NAV $928,430",
-      "detail": "daily return +0.00% \u00b7 positions value $837,037",
+      "label": "MTM mark: NAV $937,188",
+      "detail": "daily return +0.94% \u00b7 positions value $845,795",
       "ts": "2026-12-16"
     },
     {
@@ -5167,7 +5167,7 @@
     },
     {
       "date": "2026-12-16",
-      "nav": 928430.23
+      "nav": 937187.8
     }
   ],
   "spy_aligned": [
@@ -5797,12 +5797,16 @@
     },
     {
       "date": "2026-12-15",
-      "nav_equiv": null
+      "nav_equiv": 958997.78
+    },
+    {
+      "date": "2026-12-16",
+      "nav_equiv": 969554.76
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -7.16,
-    "sharpe": -1.16,
+    "total_return_pct": -6.28,
+    "sharpe": -1.04,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
