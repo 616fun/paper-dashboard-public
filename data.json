@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-15T21:36:01Z",
-  "as_of": "2026-12-15",
+  "rendered_at_utc": "2026-12-16T10:03:35Z",
+  "as_of": "2026-12-16",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "current": 928430.23,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": -10777.930000000051,
-    "day_pct": -1.1475549786535129,
+    "day_pnl": 0.0,
+    "day_pct": 0.0,
     "incep_pnl": -71569.77000000002,
     "incep_pct": -7.156977000000002,
     "deployed_pct": 90.15617037803692,
     "open_count": 1,
-    "cash_interest": 6901.43,
+    "cash_interest": 6909.3,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 109.59,
-    "total_incl_cash": 935331.66
+    "cash_interest_month": 117.46,
+    "total_incl_cash": 935339.53
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 166,
+      "days_held": 167,
       "entry_price": 371.3662,
-      "last_price": 340.260009765625,
-      "position_value": 837037.1401253662,
+      "last_price": null,
+      "position_value": null,
       "cost_basis": 913558.14,
-      "unrealized": -76521.00090137369,
-      "unrealized_pct": -8.37615007353253,
+      "unrealized": null,
+      "unrealized_pct": null,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -46,25 +46,59 @@
   ],
   "events": [
     {
-      "kind": "CLOSE",
-      "label": "Closed EPAM \u2014 HARD_STOP",
-      "detail": "47.97 shares @ $147.70 (entry $160.06) \u00b7 P&L $-593 (-7.72%) \u00b7 held 28d",
-      "ts": "2026-12-15"
-    },
-    {
       "kind": "MTM",
       "label": "MTM mark: NAV $928,430",
-      "detail": "daily return -1.15% \u00b7 positions value $837,037",
-      "ts": "2026-12-15"
+      "detail": "daily return +0.00% \u00b7 positions value $837,037",
+      "ts": "2026-12-16"
     },
     {
       "kind": "ANALYZE",
       "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "LSCC (DEFER) \u00b7 CMG (DEFER) \u00b7 BIIB (DEFER) \u00b7 BAH (DEFER) \u00b7 BMY (REJECT)",
+      "detail": "PFE (REJECT) \u00b7 LSCC (DEFER) \u00b7 BIIB (DEFER) \u00b7 BAH (DEFER) \u00b7 CHWY (DEFER)",
       "ts": ""
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-16",
+      "ticker": "PFE",
+      "company": "Pfizer",
+      "verdict": "REJECT",
+      "setup": "none",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "CHWY",
+      "company": "Chewy",
+      "verdict": "DEFER",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "BIIB",
+      "company": "Biogen",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-15",
       "ticker": "LSCC",
@@ -383,46 +417,6 @@
       "company": "AppLovin",
       "verdict": "DEFER",
       "setup": "breakout_retest",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-01",
-      "ticker": "VFC",
-      "company": "V.F",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-01",
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-01",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-12-01",
-      "ticker": "APP",
-      "company": "AppLovin",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-01",
-      "ticker": "ANF",
-      "company": "Abercrombie & Fitch Co",
-      "verdict": "DEFER",
-      "setup": "post_earnings_breakout_pullback_entry",
       "reason": "defer"
     }
   ],
@@ -2702,16 +2696,16 @@
   ],
   "closed_stats": {
     "total_realized": 5871.260000000009,
-    "today_realized": -593.0,
+    "today_realized": 0.0,
     "trade_count": 107,
-    "today_count": 1,
+    "today_count": 0,
     "win_count": 52,
     "loss_count": 40,
     "flat_count": 15,
     "win_rate": 0.5652173913043478,
     "avg_hold_days": 11.102803738317757,
     "nav_impact_pct": 0.5871260000000009,
-    "today_nav_impact_pct": -0.0593,
+    "today_nav_impact_pct": 0.0,
     "by_reason": {
       "hard_stop": 1,
       "target_2": 15,
@@ -5170,6 +5164,10 @@
     {
       "date": "2026-12-15",
       "nav": 928430.23
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 928430.23
     }
   ],
   "spy_aligned": [
@@ -5799,7 +5797,7 @@
     },
     {
       "date": "2026-12-15",
-      "nav_equiv": 958997.78
+      "nav_equiv": null
     }
   ],
   "lifetime_stats": {
