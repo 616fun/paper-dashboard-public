@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-17T02:59:03Z",
-  "as_of": "2026-12-16",
+  "rendered_at_utc": "2026-12-17T21:32:45Z",
+  "as_of": "2026-12-17",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-16",
-    "current": 937187.8,
+    "as_of": "2026-12-17",
+    "current": 963977.08,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": 8757.570000000065,
-    "day_pct": 0.9432663561590476,
-    "incep_pnl": -62812.19999999995,
-    "incep_pct": -6.281219999999996,
-    "deployed_pct": 90.24815623933645,
+    "day_pnl": 26789.27999999991,
+    "day_pct": 2.85847511032473,
+    "incep_pnl": -36022.92000000004,
+    "incep_pct": -3.6022920000000043,
+    "deployed_pct": 90.51916358841228,
     "open_count": 1,
-    "cash_interest": 6909.3,
+    "cash_interest": 6917.18,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 117.46,
-    "total_incl_cash": 944097.1000000001
+    "cash_interest_month": 125.34,
+    "total_incl_cash": 970894.26
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 168,
       "entry_price": 371.3662,
-      "last_price": 343.82000732421875,
-      "position_value": 845794.7081315246,
+      "last_price": 354.7099914550781,
+      "position_value": 872583.9895965545,
       "cost_basis": 913558.14,
-      "unrealized": -67763.43289521523,
-      "unrealized_pct": -7.417528217641026,
+      "unrealized": -40974.1514301853,
+      "unrealized_pct": -4.48511699366335,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,8 +44,37 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $963,977",
+      "detail": "daily return +2.86% \u00b7 positions value $872,584",
+      "ts": "2026-12-17"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 2 ticker(s)",
+      "detail": "PFE (REJECT) \u00b7 BAH (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-17",
+      "ticker": "PFE",
+      "company": "Pfizer",
+      "verdict": "REJECT",
+      "setup": "mean_reversion",
+      "reason": "reject"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-16",
       "ticker": "PFE",
@@ -384,6 +413,54 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.0,
+      "stop": 154.5,
+      "target_1": 181.0,
+      "target_2": 200.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-17",
+      "setup": "breakout_pullback",
+      "decision_doc": "/sessions/rcw-01jb1md5kpvnmxntjrotcxxp/mnt/tradingagents-cowork/reports/LSCC/2026-12/LSCC-decision-2026-12-17.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "BIIB",
+      "company": "Biogen",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.75,
+      "stop": 284.0,
+      "target_1": 310.84,
+      "target_2": 319.76,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-17",
+      "setup": "pullback_to_support",
+      "decision_doc": "/sessions/rcw-01jb1md5kpvnmxntjrotcxxp/mnt/tradingagents-cowork/reports/BIIB/2026-12/BIIB-decision-2026-12-17.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "CHWY",
+      "company": "Chewy",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 1.0,
+      "stop": 23.6,
+      "target_1": 27.25,
+      "target_2": 29.5,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-17",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "decision_doc": "/sessions/rcw-01jb1md5kpvnmxntjrotcxxp/mnt/tradingagents-cowork/reports/CHWY/2026-12/CHWY-decision-2026-12-17.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "MOG-A",
@@ -5131,6 +5208,10 @@
     {
       "date": "2026-12-16",
       "nav": 937187.8
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 963977.08
     }
   ],
   "spy_aligned": [
@@ -5765,11 +5846,15 @@
     {
       "date": "2026-12-16",
       "nav_equiv": 969554.76
+    },
+    {
+      "date": "2026-12-17",
+      "nav_equiv": 1001573.8
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -6.28,
-    "sharpe": -1.04,
+    "total_return_pct": -3.6,
+    "sharpe": -0.68,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
