@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-17T21:36:06Z",
+  "rendered_at_utc": "2026-12-18T01:55:20Z",
   "as_of": "2026-12-17",
   "starting_nav": 1000000.0,
   "hero": {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 168,
+      "days_held": 169,
       "entry_price": 371.3662,
-      "last_price": 354.7099914550781,
-      "position_value": 872583.9895965545,
+      "last_price": null,
+      "position_value": null,
       "cost_basis": 913558.14,
-      "unrealized": -40974.1514301853,
-      "unrealized_pct": -4.48511699366335,
+      "unrealized": null,
+      "unrealized_pct": null,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,20 +44,7 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [
-    {
-      "kind": "MTM",
-      "label": "MTM mark: NAV $963,977",
-      "detail": "daily return +2.86% \u00b7 positions value $872,584",
-      "ts": "2026-12-17"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 2 ticker(s)",
-      "detail": "PFE (REJECT) \u00b7 BAH (DEFER)",
-      "ts": ""
-    }
-  ],
+  "events": [],
   "decisions": [
     {
       "date": "2026-12-17",
@@ -365,46 +352,6 @@
     },
     {
       "date": "2026-12-04",
-      "ticker": "ACM",
-      "company": "AECOM",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-03",
-      "ticker": "ROIV",
-      "company": "Roivant Sciences",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-03",
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-03",
-      "ticker": "BILL",
-      "company": "BILL Holdings",
-      "verdict": "REJECT",
-      "setup": "merger_arb_cash_deal",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-12-03",
-      "ticker": "APP",
-      "company": "AppLovin",
-      "verdict": "DEFER",
-      "setup": "breakout_retest",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-03",
       "ticker": "ACM",
       "company": "AECOM",
       "verdict": "DEFER",
@@ -5849,7 +5796,7 @@
     },
     {
       "date": "2026-12-17",
-      "nav_equiv": 1001573.8
+      "nav_equiv": null
     }
   ],
   "lifetime_stats": {
