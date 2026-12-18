@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-18T01:55:20Z",
-  "as_of": "2026-12-17",
+  "rendered_at_utc": "2026-12-18T21:32:33Z",
+  "as_of": "2026-12-18",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-17",
-    "current": 963977.08,
+    "as_of": "2026-12-18",
+    "current": 976498.43,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": 26789.27999999991,
-    "day_pct": 2.85847511032473,
-    "incep_pnl": -36022.92000000004,
-    "incep_pct": -3.6022920000000043,
-    "deployed_pct": 90.51916358841228,
+    "day_pnl": 12521.350000000093,
+    "day_pct": 1.2989261113967663,
+    "incep_pnl": -23501.56999999995,
+    "incep_pct": -2.350156999999995,
+    "deployed_pct": 90.64073354424134,
     "open_count": 1,
-    "cash_interest": 6917.18,
+    "cash_interest": 6925.05,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 125.34,
-    "total_incl_cash": 970894.26
+    "cash_interest_month": 133.21,
+    "total_incl_cash": 983423.4800000001
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 169,
       "entry_price": 371.3662,
-      "last_price": null,
-      "position_value": null,
+      "last_price": 359.79998779296875,
+      "position_value": 885105.3434307922,
       "cost_basis": 913558.14,
-      "unrealized": null,
-      "unrealized_pct": null,
+      "unrealized": -28452.79759594763,
+      "unrealized_pct": -3.1145032065468525,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,8 +44,37 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $976,498",
+      "detail": "daily return +1.30% \u00b7 positions value $885,105",
+      "ts": "2026-12-18"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 2 ticker(s)",
+      "detail": "LSCC (DEFER) \u00b7 BIIB (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-18",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "BIIB",
+      "company": "Biogen",
+      "verdict": "DEFER",
+      "setup": "pullback_to_support",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-17",
       "ticker": "PFE",
@@ -360,6 +389,54 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.6,
+      "stop": 432.0,
+      "target_1": 481.24,
+      "target_2": 510.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-18",
+      "setup": "breakout_pullback",
+      "decision_doc": "/sessions/rcw-01jb1md6hjvjxvvejcrmkev4/mnt/tradingagents-cowork/reports/PANW/2026-12/PANW-decision-2026-12-18.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "FFIV",
+      "company": "F5",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.5,
+      "stop": 412.0,
+      "target_1": 461.6,
+      "target_2": 483.3,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-18",
+      "setup": "breakout_pullback",
+      "decision_doc": "/sessions/rcw-01jb1md6hjvjxvvejcrmkev4/mnt/tradingagents-cowork/reports/FFIV/2026-12/FFIV-decision-2026-12-18.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "JBL",
+      "company": "Jabil",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.75,
+      "stop": 272.0,
+      "target_1": 328.0,
+      "target_2": 350.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-18",
+      "setup": "post_earnings_breakout_pullback_entry",
+      "decision_doc": "/sessions/rcw-01jb1md6hjvjxvvejcrmkev4/mnt/tradingagents-cowork/reports/JBL/2026-12/JBL-decision-2026-12-18.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "LSCC",
@@ -5159,6 +5236,10 @@
     {
       "date": "2026-12-17",
       "nav": 963977.08
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 976498.43
     }
   ],
   "spy_aligned": [
@@ -5796,12 +5877,16 @@
     },
     {
       "date": "2026-12-17",
-      "nav_equiv": null
+      "nav_equiv": 1001573.8
+    },
+    {
+      "date": "2026-12-18",
+      "nav_equiv": 1013063.89
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -3.6,
-    "sharpe": -0.68,
+    "total_return_pct": -2.35,
+    "sharpe": -0.53,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
