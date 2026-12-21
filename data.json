@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-19T01:52:11Z",
-  "as_of": "2026-12-18",
+  "rendered_at_utc": "2026-12-21T21:32:48Z",
+  "as_of": "2026-12-21",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-18",
-    "current": 976498.43,
+    "as_of": "2026-12-21",
+    "current": 981689.06,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": 12521.350000000093,
-    "day_pct": 1.2989261113967663,
-    "incep_pnl": -23501.56999999995,
-    "incep_pct": -2.350156999999995,
-    "deployed_pct": 90.64073354424134,
+    "day_pnl": 5190.630000000005,
+    "day_pct": 0.531555386115675,
+    "incep_pnl": -18310.939999999944,
+    "incep_pct": -1.8310939999999947,
+    "deployed_pct": 90.69022018030843,
     "open_count": 1,
-    "cash_interest": 6925.05,
+    "cash_interest": 6948.68,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 133.21,
-    "total_incl_cash": 983423.4800000001
+    "cash_interest_month": 156.84,
+    "total_incl_cash": 988637.7400000001
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 170,
+      "days_held": 172,
       "entry_price": 371.3662,
-      "last_price": null,
-      "position_value": null,
+      "last_price": 361.9100036621094,
+      "position_value": 890295.9670657623,
       "cost_basis": 913558.14,
-      "unrealized": null,
-      "unrealized_pct": null,
+      "unrealized": -23262.173960977583,
+      "unrealized_pct": -2.5463266010451657,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,8 +44,45 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $981,689",
+      "detail": "daily return +0.53% \u00b7 positions value $890,296",
+      "ts": "2026-12-21"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 3 ticker(s)",
+      "detail": "LSCC (DEFER) \u00b7 MRNA (DEFER) \u00b7 CSCO (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-21",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "verdict": "DEFER",
+      "setup": "support_hold",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "CSCO",
+      "company": "Cisco Systems",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-18",
       "ticker": "LSCC",
@@ -344,6 +381,38 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.6,
+      "stop": 458.0,
+      "target_1": 503.5,
+      "target_2": 540.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-21",
+      "setup": "momentum_breakout",
+      "decision_doc": "/sessions/rcw-01jb1md74drekwnunhsxrkrm/mnt/Hedge Fund Build/tradingagents-cowork/reports/PANW/2026-12/PANW-decision-2026-12-21.md"
+    },
+    {
+      "kind": "QUEUED",
+      "ticker": "FFIV",
+      "company": "F5",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.5,
+      "stop": 430.0,
+      "target_1": 478.25,
+      "target_2": 497.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-21",
+      "setup": "breakout_pullback",
+      "decision_doc": "/sessions/rcw-01jb1md74drekwnunhsxrkrm/mnt/Hedge Fund Build/tradingagents-cowork/reports/FFIV/2026-12/FFIV-decision-2026-12-21.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "PANW",
@@ -5195,6 +5264,10 @@
     {
       "date": "2026-12-18",
       "nav": 976498.43
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 981689.06
     }
   ],
   "spy_aligned": [
@@ -5836,12 +5909,16 @@
     },
     {
       "date": "2026-12-18",
-      "nav_equiv": null
+      "nav_equiv": 1013063.89
+    },
+    {
+      "date": "2026-12-21",
+      "nav_equiv": 1018760.14
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -2.35,
-    "sharpe": -0.53,
+    "total_return_pct": -1.83,
+    "sharpe": -0.46,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
