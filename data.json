@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-22T03:40:09Z",
-  "as_of": "2026-12-21",
+  "rendered_at_utc": "2026-12-22T21:32:42Z",
+  "as_of": "2026-12-22",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-21",
-    "current": 981689.06,
+    "as_of": "2026-12-22",
+    "current": 974850.28,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": 5190.630000000005,
-    "day_pct": 0.531555386115675,
-    "incep_pnl": -18310.939999999944,
-    "incep_pct": -1.8310939999999947,
-    "deployed_pct": 90.69022018030843,
+    "day_pnl": -6838.780000000028,
+    "day_pct": -0.6966340238119826,
+    "incep_pnl": -25149.719999999972,
+    "incep_pct": -2.514971999999997,
+    "deployed_pct": 90.6249101144024,
     "open_count": 1,
-    "cash_interest": 6948.68,
+    "cash_interest": 6956.56,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 156.84,
-    "total_incl_cash": 988637.7400000001
+    "cash_interest_month": 164.72,
+    "total_incl_cash": 981806.8400000001
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 173,
       "entry_price": 371.3662,
-      "last_price": 361.9100036621094,
-      "position_value": 890295.9670657623,
+      "last_price": 359.1300048828125,
+      "position_value": 883457.190362683,
       "cost_basis": 913558.14,
-      "unrealized": -23262.173960977583,
-      "unrealized_pct": -2.5463266010451657,
+      "unrealized": -30100.950664056814,
+      "unrealized_pct": -3.2949135158739455,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,8 +44,61 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $974,850",
+      "detail": "daily return -0.70% \u00b7 positions value $883,457",
+      "ts": "2026-12-22"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 5 ticker(s)",
+      "detail": "LSCC (DEFER) \u00b7 CHTR (DEFER) \u00b7 CSCO (DEFER) \u00b7 BAH (DEFER) \u00b7 CHWY (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-22",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CSCO",
+      "company": "Cisco Systems",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CHWY",
+      "company": "Chewy",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CHTR",
+      "company": "Charter Communications",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "BAH",
+      "company": "Booz Allen Hamilton Holding",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-21",
       "ticker": "MRNA",
@@ -5231,6 +5284,10 @@
     {
       "date": "2026-12-21",
       "nav": 981689.06
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 974850.28
     }
   ],
   "spy_aligned": [
@@ -5877,11 +5934,15 @@
     {
       "date": "2026-12-21",
       "nav_equiv": 1018760.14
+    },
+    {
+      "date": "2026-12-22",
+      "nav_equiv": 1014888.38
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -1.83,
-    "sharpe": -0.46,
+    "total_return_pct": -2.51,
+    "sharpe": -0.54,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
