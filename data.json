@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-23T03:03:17Z",
-  "as_of": "2026-12-22",
+  "rendered_at_utc": "2026-12-23T21:32:42Z",
+  "as_of": "2026-12-23",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-22",
-    "current": 974850.28,
+    "as_of": "2026-12-23",
+    "current": 982181.01,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": -6838.780000000028,
-    "day_pct": -0.6966340238119826,
-    "incep_pnl": -25149.719999999972,
-    "incep_pct": -2.514971999999997,
-    "deployed_pct": 90.6249101144024,
+    "day_pnl": 7330.729999999981,
+    "day_pct": 0.7519852176684999,
+    "incep_pnl": -17818.98999999999,
+    "incep_pct": -1.781898999999999,
+    "deployed_pct": 90.69488321709662,
     "open_count": 1,
-    "cash_interest": 6956.56,
+    "cash_interest": 6964.43,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 164.72,
-    "total_incl_cash": 981806.8400000001
+    "cash_interest_month": 172.59,
+    "total_incl_cash": 989145.4400000001
   },
   "positions": [
     {
@@ -27,11 +27,11 @@
       "entry_date": "2026-07-02",
       "days_held": 174,
       "entry_price": 371.3662,
-      "last_price": null,
-      "position_value": null,
+      "last_price": 362.1099853515625,
+      "position_value": 890787.9205619507,
       "cost_basis": 913558.14,
-      "unrealized": null,
-      "unrealized_pct": null,
+      "unrealized": -22770.220464789192,
+      "unrealized_pct": -2.492476334259136,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,8 +44,53 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $982,181",
+      "detail": "daily return +0.75% \u00b7 positions value $890,788",
+      "ts": "2026-12-23"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 4 ticker(s)",
+      "detail": "APP (DEFER) \u00b7 LSCC (DEFER) \u00b7 CSCO (DEFER) \u00b7 CHWY (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-23",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "CSCO",
+      "company": "Cisco Systems",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "CHWY",
+      "company": "Chewy",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-22",
       "ticker": "LSCC",
@@ -344,6 +389,22 @@
     }
   ],
   "watch_list": [
+    {
+      "kind": "QUEUED",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "APPROVE WITH MODIFICATIONS",
+      "direction": "LONG",
+      "size_pct": 0.6,
+      "stop": 458.0,
+      "target_1": 503.5,
+      "target_2": 540.0,
+      "entry_zone": null,
+      "modifications": null,
+      "logged_date": "2026-12-23",
+      "setup": "momentum_breakout",
+      "decision_doc": "/sessions/rcw-01jb1md64zmugzkwyoxnznnl/mnt/tradingagents-cowork/reports/PANW/2026-12/PANW-decision-2026-12-23.md"
+    },
     {
       "kind": "QUEUED",
       "ticker": "PANW",
@@ -5235,6 +5296,10 @@
     {
       "date": "2026-12-22",
       "nav": 974850.28
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 982181.01
     }
   ],
   "spy_aligned": [
@@ -5883,13 +5948,13 @@
       "nav_equiv": 1018760.14
     },
     {
-      "date": "2026-12-22",
-      "nav_equiv": null
+      "date": "2026-12-23",
+      "nav_equiv": 1022882.68
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -2.51,
-    "sharpe": -0.54,
+    "total_return_pct": -1.78,
+    "sharpe": -0.46,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
