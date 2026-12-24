@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-23T21:35:50Z",
+  "rendered_at_utc": "2026-12-24T03:00:07Z",
   "as_of": "2026-12-23",
   "starting_nav": 1000000.0,
   "hero": {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 174,
+      "days_held": 175,
       "entry_price": 371.3662,
       "last_price": 362.1099853515625,
       "position_value": 890787.9205619507,
@@ -44,20 +44,7 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [
-    {
-      "kind": "MTM",
-      "label": "MTM mark: NAV $982,181",
-      "detail": "daily return +0.75% \u00b7 positions value $890,788",
-      "ts": "2026-12-23"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 4 ticker(s)",
-      "detail": "APP (DEFER) \u00b7 LSCC (DEFER) \u00b7 CSCO (DEFER) \u00b7 CHWY (DEFER)",
-      "ts": ""
-    }
-  ],
+  "events": [],
   "decisions": [
     {
       "date": "2026-12-23",
@@ -341,46 +328,6 @@
     },
     {
       "date": "2026-12-10",
-      "ticker": "BAH",
-      "company": "Booz Allen Hamilton Holding",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-09",
-      "ticker": "PANW",
-      "company": "Palo Alto Networks",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-09",
-      "ticker": "GDDY",
-      "company": "GoDaddy",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-09",
-      "ticker": "FTNT",
-      "company": "Fortinet",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-09",
-      "ticker": "CHTR",
-      "company": "Charter Communications",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-09",
       "ticker": "BAH",
       "company": "Booz Allen Hamilton Holding",
       "verdict": "DEFER",
@@ -5946,6 +5893,10 @@
     {
       "date": "2026-12-21",
       "nav_equiv": 1018760.14
+    },
+    {
+      "date": "2026-12-22",
+      "nav_equiv": 1014888.38
     },
     {
       "date": "2026-12-23",
