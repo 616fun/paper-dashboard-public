@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-24T21:35:50Z",
+  "rendered_at_utc": "2026-12-25T02:53:03Z",
   "as_of": "2026-12-24",
   "starting_nav": 1000000.0,
   "hero": {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 175,
+      "days_held": 176,
       "entry_price": 371.3662,
       "last_price": 364.7200012207031,
       "position_value": 897208.5405469207,
@@ -44,20 +44,7 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [
-    {
-      "kind": "MTM",
-      "label": "MTM mark: NAV $988,602",
-      "detail": "daily return +0.65% \u00b7 positions value $897,209",
-      "ts": "2026-12-24"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 4 ticker(s)",
-      "detail": "PANW (DEFER) \u00b7 APP (DEFER) \u00b7 LSCC (DEFER) \u00b7 CSCO (DEFER)",
-      "ts": ""
-    }
-  ],
+  "events": [],
   "decisions": [
     {
       "date": "2026-12-24",
@@ -349,30 +336,6 @@
     },
     {
       "date": "2026-12-11",
-      "ticker": "BAH",
-      "company": "Booz Allen Hamilton Holding",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-10",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "verdict": "REJECT",
-      "setup": "avoid",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-12-10",
-      "ticker": "CHTR",
-      "company": "Charter Communications",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-10",
       "ticker": "BAH",
       "company": "Booz Allen Hamilton Holding",
       "verdict": "DEFER",
