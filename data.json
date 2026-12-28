@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-25T02:53:03Z",
-  "as_of": "2026-12-24",
+  "rendered_at_utc": "2026-12-28T21:32:54Z",
+  "as_of": "2026-12-28",
   "starting_nav": 1000000.0,
   "hero": {
-    "as_of": "2026-12-24",
-    "current": 988601.63,
+    "as_of": "2026-12-28",
+    "current": 986805.81,
     "starting": 1000000.0,
     "cash": 91393.09,
-    "day_pnl": 6420.619999999995,
-    "day_pct": 0.6537104601523496,
-    "incep_pnl": -11398.369999999995,
-    "incep_pct": -1.1398369999999995,
-    "deployed_pct": 90.75531667897411,
+    "day_pnl": -1795.8199999999488,
+    "day_pct": -0.181652542895357,
+    "incep_pnl": -13194.189999999944,
+    "incep_pct": -1.3194189999999943,
+    "deployed_pct": 90.73849291584533,
     "open_count": 1,
-    "cash_interest": 6972.31,
+    "cash_interest": 7003.81,
     "cash_yield_annual": 0.031453,
-    "cash_interest_month": 180.47,
-    "total_incl_cash": 995573.9400000001
+    "cash_interest_month": 211.97,
+    "total_incl_cash": 993809.6200000001
   },
   "positions": [
     {
@@ -25,13 +25,13 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 176,
+      "days_held": 179,
       "entry_price": 371.3662,
-      "last_price": 364.7200012207031,
-      "position_value": 897208.5405469207,
+      "last_price": 363.989990234375,
+      "position_value": 895412.7188496337,
       "cost_basis": 913558.14,
-      "unrealized": -16349.600479819113,
-      "unrealized_pct": -1.789661735315931,
+      "unrealized": -18145.422177106142,
+      "unrealized_pct": -1.9862361640948942,
       "stop": null,
       "stop_dist_pct": null,
       "target_1": null,
@@ -44,8 +44,61 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "MTM",
+      "label": "MTM mark: NAV $986,806",
+      "detail": "daily return -0.18% \u00b7 positions value $895,413",
+      "ts": "2026-12-28"
+    },
+    {
+      "kind": "ANALYZE",
+      "label": "Autopilot analyzed 5 ticker(s)",
+      "detail": "PANW (DEFER) \u00b7 APP (DEFER) \u00b7 LSCC (DEFER) \u00b7 CHTR (DEFER) \u00b7 FTNT (DEFER)",
+      "ts": ""
+    }
+  ],
   "decisions": [
+    {
+      "date": "2026-12-28",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "verdict": "DEFER",
+      "setup": "momentum_breakout",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "LSCC",
+      "company": "Lattice Semiconductor",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "FTNT",
+      "company": "Fortinet",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "CHTR",
+      "company": "Charter Communications",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "verdict": "DEFER",
+      "setup": "breakout_pullback",
+      "reason": "defer"
+    },
     {
       "date": "2026-12-24",
       "ticker": "PANW",
@@ -308,38 +361,6 @@
       "company": "Biogen",
       "verdict": "DEFER",
       "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "QLYS",
-      "company": "Qualys",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "POOL",
-      "company": "Pool",
-      "verdict": "REJECT",
-      "setup": "none (range; wait for trigger)",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "PANW",
-      "company": "Palo Alto Networks",
-      "verdict": "DEFER",
-      "setup": "support_hold",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "BAH",
-      "company": "Booz Allen Hamilton Holding",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
       "reason": "defer"
     }
   ],
@@ -5275,6 +5296,10 @@
     {
       "date": "2026-12-24",
       "nav": 988601.63
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 986805.81
     }
   ],
   "spy_aligned": [
@@ -5933,11 +5958,15 @@
     {
       "date": "2026-12-24",
       "nav_equiv": 1030946.6
+    },
+    {
+      "date": "2026-12-28",
+      "nav_equiv": 1028648.64
     }
   ],
   "lifetime_stats": {
-    "total_return_pct": -1.14,
-    "sharpe": -0.38,
+    "total_return_pct": -1.32,
+    "sharpe": -0.41,
     "max_dd_pct": -10.5,
     "hit_rate": 0.486,
     "profit_factor": 1.09,
