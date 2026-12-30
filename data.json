@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-29T21:35:56Z",
+  "rendered_at_utc": "2026-12-30T03:13:48Z",
   "as_of": "2026-12-29",
   "starting_nav": 1000000.0,
   "hero": {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 180,
+      "days_held": 181,
       "entry_price": 371.3662,
       "last_price": 362.760009765625,
       "position_value": 892386.9758753661,
@@ -44,20 +44,7 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [
-    {
-      "kind": "MTM",
-      "label": "MTM mark: NAV $983,780",
-      "detail": "daily return -0.31% \u00b7 positions value $892,387",
-      "ts": "2026-12-29"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "APP (DEFER) \u00b7 LSCC (DEFER) \u00b7 CHTR (DEFER) \u00b7 FTNT (DEFER) \u00b7 CHWY (DEFER)",
-      "ts": ""
-    }
-  ],
+  "events": [],
   "decisions": [
     {
       "date": "2026-12-29",
@@ -333,46 +320,6 @@
     },
     {
       "date": "2026-12-16",
-      "ticker": "BAH",
-      "company": "Booz Allen Hamilton Holding",
-      "verdict": "DEFER",
-      "setup": "breakout_pullback",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-15",
-      "ticker": "LSCC",
-      "company": "Lattice Semiconductor",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-15",
-      "ticker": "CMG",
-      "company": "Chipotle Mexican Grill",
-      "verdict": "DEFER",
-      "setup": "mean_reversion",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-15",
-      "ticker": "BMY",
-      "company": "Bristol-Myers Squibb Company",
-      "verdict": "REJECT",
-      "setup": "none",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-12-15",
-      "ticker": "BIIB",
-      "company": "Biogen",
-      "verdict": "DEFER",
-      "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-15",
       "ticker": "BAH",
       "company": "Booz Allen Hamilton Holding",
       "verdict": "DEFER",
