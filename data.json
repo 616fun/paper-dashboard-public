@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rendered_at_utc": "2026-12-31T21:35:48Z",
+  "rendered_at_utc": "2027-01-01T03:29:54Z",
   "as_of": "2026-12-31",
   "starting_nav": 1000000.0,
   "hero": {
@@ -25,7 +25,7 @@
       "company": "Vanguard Morningstar Total Stock Market ETF",
       "direction": "LONG",
       "entry_date": "2026-07-02",
-      "days_held": 182,
+      "days_held": 183,
       "entry_price": 371.3662,
       "last_price": 356.3900146484375,
       "position_value": 876716.8343880492,
@@ -44,20 +44,7 @@
       "sector": "_CORE_"
     }
   ],
-  "events": [
-    {
-      "kind": "MTM",
-      "label": "MTM mark: NAV $968,110",
-      "detail": "daily return -0.79% \u00b7 positions value $876,717",
-      "ts": "2026-12-31"
-    },
-    {
-      "kind": "ANALYZE",
-      "label": "Autopilot analyzed 5 ticker(s)",
-      "detail": "PANW (DEFER) \u00b7 LSCC (DEFER) \u00b7 TLN (DEFER) \u00b7 FTNT (DEFER) \u00b7 CSCO (DEFER)",
-      "ts": ""
-    }
-  ],
+  "events": [],
   "decisions": [
     {
       "date": "2026-12-31",
@@ -361,22 +348,6 @@
       "company": "Biogen",
       "verdict": "DEFER",
       "setup": "pullback_to_support",
-      "reason": "defer"
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "PFE",
-      "company": "Pfizer",
-      "verdict": "REJECT",
-      "setup": "mean_reversion",
-      "reason": "reject"
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "BAH",
-      "company": "Booz Allen Hamilton Holding",
-      "verdict": "DEFER",
-      "setup": "support_hold",
       "reason": "defer"
     }
   ],
